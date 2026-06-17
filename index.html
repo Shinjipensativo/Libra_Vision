@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LibrasConecta — Inclusão que fala com todos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">🤟</span>
+        <span class="logo-text">LibrasConecta</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#traducao">Tradução</a></li>
+        <li><a href="#aulas">Aulas</a></li>
+        <li><a href="#criancas">Crianças</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+      <a href="#demo" class="btn-nav">Experimente</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#traducao">Tradução</a>
+      <a href="#aulas">Aulas</a>
+      <a href="#criancas">Crianças</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#demo" class="btn-nav">Experimente</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🏆 Desafio Liga Jovem 2025</div>
+      <h1 class="hero-title">
+        A tecnologia que<br/>
+        <span class="gradient-text">fala com as mãos</span>
+      </h1>
+      <p class="hero-desc">
+        Tradução de Libras em tempo real, aulas interativas e aprendizado lúdico para crianças — tudo em um só lugar. Porque inclusão não pode esperar.
+      </p>
+      <div class="hero-cta">
+        <a href="#demo" class="btn-primary">Ver demonstração</a>
+        <a href="#sobre" class="btn-ghost">Saiba mais ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10M+</span>
+          <span class="stat-label">Surdos no Brasil</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Módulos inclusivos</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Gratuito e acessível</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="phone-header">
+            <div class="ph-dot red"></div>
+            <div class="ph-dot yellow"></div>
+            <div class="ph-dot green"></div>
+          </div>
+          <div class="phone-body">
+            <div class="cam-preview">
+              <div class="cam-overlay">
+                <div class="hand-anim" id="handAnim">
+                  <div class="hand">🤟</div>
+                </div>
+                <div class="detection-box"></div>
+              </div>
+              <div class="scan-line"></div>
+            </div>
+            <div class="translation-result">
+              <span class="tr-label">Detectado:</span>
+              <span class="tr-word" id="trWord">EU TE AMO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNCIONALIDADES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">O que oferecemos</div>
+      <h2 class="section-title">Três pilares de inclusão</h2>
+      <div class="features-grid">
+
+        <div class="feature-card" data-index="1">
+          <div class="feature-icon-wrap" style="--c:#7C3AED">
+            <span class="feature-icon">📷</span>
+          </div>
+          <div class="feature-num">01</div>
+          <h3>Tradução Instantânea</h3>
+          <p>Aponte a câmera e veja a tradução em Libras acontecer em tempo real. Sem delays, sem barreiras — comunicação fluida para todos.</p>
+          <a href="#traducao" class="feature-link">Explorar →</a>
+        </div>
+
+        <div class="feature-card featured" data-index="2">
+          <div class="feature-badge-card">⭐ Destaque</div>
+          <div class="feature-icon-wrap" style="--c:#059669">
+            <span class="feature-icon">🎓</span>
+          </div>
+          <div class="feature-num">02</div>
+          <h3>Aulas de Informática em Libras</h3>
+          <p>Aprenda a usar computadores, smartphones e ferramentas digitais com aulas 100% em Libras. Inclusão digital na prática.</p>
+          <a href="#aulas" class="feature-link">Explorar →</a>
+        </div>
+
+        <div class="feature-card" data-index="3">
+          <div class="feature-icon-wrap" style="--c:#F59E0B">
+            <span class="feature-icon">🦊</span>
+          </div>
+          <div class="feature-num">03</div>
+          <h3>Aprendizado Infantil</h3>
+          <p>Avatares fofos e jogos interativos ensinam Libras para crianças de forma divertida. Inclusão desde a infância!</p>
+          <a href="#criancas" class="feature-link">Explorar →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRADUÇÃO -->
+  <section class="module-section" id="traducao">
+    <div class="container split reverse">
+      <div class="split-text">
+        <div class="section-label" style="color:#7C3AED">Módulo 01</div>
+        <h2 class="section-title">Tradução de Libras<br/><span class="gradient-text-purple">em tempo real</span></h2>
+        <p class="split-desc">Usando visão computacional e inteligência artificial, o LibrasConecta detecta gestos pela câmera do dispositivo e converte instantaneamente para texto ou áudio — e vice-versa.</p>
+        <ul class="check-list">
+          <li><span class="check">✓</span> Detecção via câmera frontal ou traseira</li>
+          <li><span class="check">✓</span> Funciona offline após instalação</li>
+          <li><span class="check">✓</span> Texto para Libras com animações</li>
+          <li><span class="check">✓</span> Histórico de conversas salvo</li>
+        </ul>
+        <a href="#demo" class="btn-primary" style="--btn-bg:#7C3AED">Testar tradução</a>
+      </div>
+      <div class="split-visual">
+        <div class="demo-card purple-card">
+          <div class="demo-camera">
+            <div class="camera-frame">
+              <div class="hand-signs">
+                <span class="sign active" id="sign0">🤟</span>
+                <span class="sign" id="sign1">👋</span>
+                <span class="sign" id="sign2">✌️</span>
+                <span class="sign" id="sign3">👌</span>
+                <span class="sign" id="sign4">🤲</span>
+              </div>
+              <div class="corner tl"></div>
+              <div class="corner tr"></div>
+              <div class="corner bl"></div>
+              <div class="corner br"></div>
+            </div>
+          </div>
+          <div class="demo-output">
+            <div class="output-bar">
+              <span class="output-icon">🔤</span>
+              <span class="output-text" id="outputText">Olá, tudo bem?</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AULAS -->
+  <section class="module-section bg-dark" id="aulas">
+    <div class="container split">
+      <div class="split-visual">
+        <div class="courses-preview">
+          <div class="course-item active">
+            <div class="course-thumb" style="background:linear-gradient(135deg,#059669,#34D399)">💻</div>
+            <div class="course-info">
+              <span class="course-title">Introdução ao Computador</span>
+              <div class="course-bar"><div class="course-fill" style="width:75%"></div></div>
+              <span class="course-prog">75% concluído</span>
+            </div>
+          </div>
+          <div class="course-item">
+            <div class="course-thumb" style="background:linear-gradient(135deg,#2563EB,#60A5FA)">🌐</div>
+            <div class="course-info">
+              <span class="course-title">Navegando na Internet</span>
+              <div class="course-bar"><div class="course-fill" style="width:40%"></div></div>
+              <span class="course-prog">40% concluído</span>
+            </div>
+          </div>
+          <div class="course-item">
+            <div class="course-thumb" style="background:linear-gradient(135deg,#9333EA,#C084FC)">📱</div>
+            <div class="course-info">
+              <span class="course-title">Apps e Smartphones</span>
+              <div class="course-bar"><div class="course-fill" style="width:10%"></div></div>
+              <span class="course-prog">Novo</span>
+            </div>
+          </div>
+          <div class="course-item">
+            <div class="course-thumb" style="background:linear-gradient(135deg,#DC2626,#F87171)">📧</div>
+            <div class="course-info">
+              <span class="course-title">E-mail e Comunicação</span>
+              <div class="course-bar"><div class="course-fill" style="width:0%"></div></div>
+              <span class="course-prog">Em breve</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="split-text">
+        <div class="section-label" style="color:#34D399">Módulo 02</div>
+        <h2 class="section-title light-title">Aulas de informática<br/><span style="color:#34D399">ensinadas em Libras</span></h2>
+        <p class="split-desc light-desc">Professores surdos e intérpretes conduzem aulas completas de informática em Libras. Cada lição tem legenda, narração e exercícios práticos adaptados.</p>
+        <ul class="check-list light-list">
+          <li><span class="check green-check">✓</span> Videoaulas com instrutor em Libras</li>
+          <li><span class="check green-check">✓</span> Exercícios práticos interativos</li>
+          <li><span class="check green-check">✓</span> Certificado de conclusão</li>
+          <li><span class="check green-check">✓</span> Comunidade de apoio</li>
+        </ul>
+        <a href="#" class="btn-primary" style="--btn-bg:#059669">Ver cursos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRIANÇAS -->
+  <section class="module-section" id="criancas">
+    <div class="container split reverse">
+      <div class="split-text">
+        <div class="section-label" style="color:#F59E0B">Módulo 03</div>
+        <h2 class="section-title">Aprender Libras<br/><span class="gradient-text-orange">é uma aventura!</span></h2>
+        <p class="split-desc">Com avatares fofinhos e jogos divertidos, as crianças aprendem Libras sem perceber que estão estudando. Uma experiência mágica de inclusão desde pequenininho!</p>
+        <ul class="check-list">
+          <li><span class="check orange-check">✓</span> Avatares animados que respondem ao toque</li>
+          <li><span class="check orange-check">✓</span> Jogos de memória com sinais</li>
+          <li><span class="check orange-check">✓</span> Histórias interativas em Libras</li>
+          <li><span class="check orange-check">✓</span> Recompensas e conquistas</li>
+        </ul>
+        <div class="coming-soon-tag">🚧 Em desenvolvimento</div>
+      </div>
+      <div class="split-visual">
+        <div class="kids-preview">
+          <div class="avatar-showcase">
+            <div class="avatar-card" id="avatarCard">
+              <div class="avatar-face" id="avatarFace">🦊</div>
+              <div class="avatar-name">Rafinha</div>
+              <div class="avatar-speech" id="avatarSpeech">Oi! Eu sou o Rafinha e vou te ensinar Libras!</div>
+            </div>
+            <div class="avatar-buttons">
+              <button class="avatar-btn active" onclick="changeAvatar('🦊','Rafinha','Oi! Eu sou o Rafinha e vou te ensinar Libras!')" style="background:#F59E0B">🦊</button>
+              <button class="avatar-btn" onclick="changeAvatar('🐼','Panda Zé','Olá! Vamos aprender juntos com diversão!')" style="background:#6B7280">🐼</button>
+              <button class="avatar-btn" onclick="changeAvatar('🦁','Leão Leo','Rugido! Eu adoro ensinar palavras novas!')" style="background:#DC2626">🦁</button>
+              <button class="avatar-btn" onclick="changeAvatar('🐬','Dolfinha','Splash! Água e Libras, a combinação perfeita!')" style="background:#2563EB">🐬</button>
+            </div>
+          </div>
+          <div class="game-preview">
+            <div class="game-label">🎮 Mini-jogo: Qual é o sinal?</div>
+            <div class="game-sign">🤟</div>
+            <div class="game-options">
+              <button class="game-opt correct" onclick="selectAnswer(this, true)">EU TE AMO</button>
+              <button class="game-opt" onclick="selectAnswer(this, false)">OBRIGADO</button>
+              <button class="game-opt" onclick="selectAnswer(this, false)">BOM DIA</button>
+            </div>
+            <div class="game-feedback" id="gameFeedback"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO INTERATIVO -->
+  <section class="demo-section" id="demo">
+    <div class="container">
+      <div class="section-label">Experimente agora</div>
+      <h2 class="section-title">Simulador de tradução</h2>
+      <p class="section-sub">Digite uma palavra ou frase para ver como o LibrasConecta funciona</p>
+      <div class="demo-box">
+        <div class="demo-input-area">
+          <textarea class="demo-textarea" id="demoInput" placeholder="Digite aqui: ex. Bom dia, como você está?" rows="4"></textarea>
+          <button class="btn-primary demo-translate-btn" onclick="translateDemo()">
+            <span>Traduzir para Libras</span> 🤟
+          </button>
+        </div>
+        <div class="demo-arrow">→</div>
+        <div class="demo-output-area" id="demoOutput">
+          <div class="demo-placeholder">
+            <span class="demo-placeholder-icon">🤟</span>
+            <span>A tradução aparecerá aqui</span>
+          </div>
+        </div>
+      </div>
+      <div class="demo-quick-words">
+        <span class="quick-label">Palavras rápidas:</span>
+        <button class="quick-word" onclick="setDemo('Olá')">Olá</button>
+        <button class="quick-word" onclick="setDemo('Obrigado')">Obrigado</button>
+        <button class="quick-word" onclick="setDemo('Eu te amo')">Eu te amo</button>
+        <button class="quick-word" onclick="setDemo('Bom dia')">Bom dia</button>
+        <button class="quick-word" onclick="setDemo('Ajuda')">Ajuda</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE / IMPACTO -->
+  <section class="impact-section" id="sobre">
+    <div class="container">
+      <div class="section-label">Nossa missão</div>
+      <h2 class="section-title">Por que o LibrasConecta?</h2>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-icon">🇧🇷</div>
+          <h3>10 milhões de surdos</h3>
+          <p>O Brasil tem uma das maiores populações surdas do mundo, ainda assim faltam ferramentas acessíveis e gratuitas.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">📱</div>
+          <h3>Exclusão digital</h3>
+          <p>Grande parte dos conteúdos digitais não possuem acessibilidade em Libras, criando uma barreira enorme de informação.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">🌱</div>
+          <h3>Começa cedo</h3>
+          <p>Crianças que aprendem Libras desde cedo constroem uma sociedade mais empática e verdadeiramente inclusiva.</p>
+        </div>
+      </div>
+      <div class="team-section">
+        <div class="section-label">O projeto</div>
+        <h2 class="section-title">Desenvolvido para o Liga Jovem</h2>
+        <p class="team-desc">Este é um projeto-conceito criado para o Desafio Liga Jovem, com o objetivo de demonstrar como a tecnologia pode ser uma poderosa ferramenta de inclusão social. O LibrasConecta é uma proposta de plataforma gratuita, acessível e pensada para transformar a comunicação entre surdos e ouvintes no Brasil.</p>
+        <div class="liga-badge">
+          <span>🏆</span>
+          <div>
+            <strong>Desafio Liga Jovem</strong>
+            <span>Categoria: Tecnologia & Inclusão Social</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">🤟</span>
+            <span class="logo-text">LibrasConecta</span>
+          </a>
+          <p>Tecnologia que inclui. Comunicação que transforma.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <strong>Módulos</strong>
+            <a href="#traducao">Tradução Instantânea</a>
+            <a href="#aulas">Aulas em Libras</a>
+            <a href="#criancas">Aprendizado Infantil</a>
+          </div>
+          <div class="footer-col">
+            <strong>Projeto</strong>
+            <a href="#sobre">Sobre</a>
+            <a href="#demo">Demo</a>
+            <a href="#">Liga Jovem</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 LibrasConecta — Projeto Liga Jovem</span>
+        <span>Feito com 💜 para um Brasil mais inclusivo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
